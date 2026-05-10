@@ -1,4 +1,3 @@
-dataviz_agent/.env
 .venv/
 __pycache__/
 *.pyc
